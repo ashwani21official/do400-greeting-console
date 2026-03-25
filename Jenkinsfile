@@ -25,7 +25,7 @@ pipeline{
         stage('Release') {
            steps {
                sh '''
-                oc project ysokeu-greetings
+                oc project ysoken-greetings
                 oc start-build greeting-console --follow --wait
                   '''
            }
