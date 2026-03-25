@@ -21,6 +21,16 @@ pipeline{
             }
         }
 
-        // Add the Release stage here
+
+        stage('Release') {
+           steps {
+               sh '''
+                oc project ysokeu-greetings
+                oc start-build greeting-console --follow --wait
+                  '''
+           }
+       }
+
+        // Ad the Release stage here
     }
 }
